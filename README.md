@@ -1,22 +1,21 @@
-# AI--study-planner
-An AI-powered study planner that helps students create personalized study schedules, manage subjects, track daily tasks, and monitor academic progress.
 # AI Study Planner
 
-AI Study Planner is a web application that helps students organize their studies and prepare for exams.
+AI Study Planner is an AI-powered web application that helps students organize their studies and prepare for examinations.
 
 ## Features
 - Student Login
 - Add Subjects and Exam Dates
-- AI Study Timetable
-- Daily Task Tracking
-- Progress Tracking
+- AI-Generated Study Timetable
+- Mark Tasks as Completed
+- Automatic Timetable Adjustment
+- Daily Study Progress Tracking
 
-## Technologies
+## Technologies Used
 - React
 - TypeScript
 - Tailwind CSS
 - Firebase
-- Gemini AI
+- Google Gemini API
 
 ## Project Status
 Ongoing
